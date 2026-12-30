@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.log
+muted-by-wheel.json
+
+# Local only: design reference and old comparisons
+wheel-reference.webp
+ripples-compare.*

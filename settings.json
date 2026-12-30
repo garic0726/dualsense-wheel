@@ -1,0 +1,54 @@
+{
+  // Saved changes apply straight away; no restart needed.
+  // Programs the wheels open over, by process name. "*" = every program and the Windows desktop (games too).
+  "targetProcesses": ["ChatGPT"],
+
+  // Position and size, as parts of the window behind (0 to 1).
+  // centreX is the right stick's wheel; leftWheel turns the left stick's wheel on or off.
+  "centreX": 0.79,
+  "leftWheel": true,
+  "leftCentreX": 0.21,
+  "centreY": 0.63,
+  "diameter": 0.41,
+
+  // Stick travel (0 to 1) that starts and clears a selection, and how far past an edge you must go.
+  "selectAt": 0.35,
+  "clearAt": 0.25,
+  "edgeToleranceDegrees": 5,
+
+  // Glass: how strongly it is tinted, how bright the reflections on the labels are,
+  // how blurred the chat behind it is (0 = clear, 1 = very soft), and how far the rim bends it.
+  "glassOpacity": 0.52,
+  "glow": 1.0,
+  "frost": 0.45,
+  "refraction": 1.0,
+
+  // Water ripples in the glass (0 = still, 2 = strongest).
+  "ripples": 0.55,
+  // How fast they travel (0.1 = very slow, 1 = lively).
+  "rippleSpeed": 0.45,
+
+  // How gradually the circle melts into the page (0 = clean cut, 1 = very gradual).
+  "edgeSoftness": 0.6,
+
+  // How strongly the selected sector lights up.
+  "highlight": 1.0,
+
+  // 0 = soft light only, 1 = a bright line around the selected sector as well.
+  "selectionLine": 1.0,
+
+  // Sand that always surrounds the wheel (0 = none, 1.4 = most).
+  "sandAround": 1.0,
+
+  // How lively that sand is (0 = calm, 2 = wild).
+  "sandActivity": 1.0,
+
+  // Extra sand thrown by moving the stick. Life is in seconds; the others are multipliers.
+  "sandAmount": 1.0,
+  "sandLife": 1.2,
+  "sandThrow": 1.0,
+  "sandGrainSize": 1.0,
+
+  // Stick jitter smaller than this makes no sand.
+  "stickNoise": 0.025
+}
